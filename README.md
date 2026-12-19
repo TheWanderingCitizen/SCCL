@@ -1,6 +1,6 @@
 # StarCitizen Chinese Localization Kit
 
-汉化部分遵循协议 CC BY NA SA 4.0 进行发布
+汉化部分遵循协议 CC BY-NA-SA 4.0 进行发布
 
 中文百科汉化组使用的《星际公民》汉化差异对比与版本发布工具。
 
